@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine</title>
+<style>
+  .btn {
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+  }
+
+  .btn:hover {
+    transform: scale(1.1);
+  }
+
+  .yes {
+    background: #ff4d88;
+    color: white;
+    margin-right: 15px;
+  }
+
+  .no {
+    background: #e0e0e0;
+    color: #333;
+  }
+</style>			
+</head>
+
+<body style="background:pink; display:flex; justify-content:center; align-items:center; height:100vh;">
+
+  <div style="background:white; padding:30px; border-radius:20px; text-align:center;">
+    <h2>Nourane, Will you be my Valentine? ❤️</h2>
+    <button class="btn yes" onclick="window.location.href='yes.html'">Yes 💖</button>
+    <button class="btn no" id="no">No 🙄</button>
+  </div>
+
+  <script>
+    
+
+    const noBtn = document.getElementById("no");
+    noBtn.onmouseover = function () {
+      noBtn.style.position = "absolute";
+      noBtn.style.left = Math.random() * 300 + "px";
+      noBtn.style.top = Math.random() * 300 + "px";
+    };
+  </script>
+
+</body>
+</html>
